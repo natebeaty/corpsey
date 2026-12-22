@@ -3,7 +3,7 @@ certifi==2026.11.20
 chardet==5.2.0
 charset-normalizer==3.4.1
 cssselect2==0.8.0
-Django==5.2.19
+Django==5.2.20
 django-cleanup==9.0.0
 django-clearcache==1.2.1
 django-flatpages-x==0.1.5
@@ -29,7 +29,7 @@ requests-oauthlib==2.0.0
 six==1.17.0
 sorl-thumbnail==12.11.0
 sqlparse==0.6.1
-svglib==2.4.0
+svglib==2.5.0
 tinycss2==1.4.0
 tokenize_rt==6.1.0
 typing_extensions==4.13.2
